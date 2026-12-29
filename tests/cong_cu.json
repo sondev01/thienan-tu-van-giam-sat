@@ -1,0 +1,13 @@
+[
+ [
+  "thienan-truong-doan-tvgs",
+  "theo_doi_han.py",
+  [
+   "assets/mau_ho_so.csv",
+   "--ngay",
+   "2027-01-11",
+   "--truoc",
+   "15"
+  ]
+ ]
+]
