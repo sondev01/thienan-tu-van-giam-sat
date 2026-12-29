@@ -16,6 +16,7 @@ Vật tư đúng duyệt, tuyến và cao độ, giá đỡ, độ dốc, nối,
 ## Thử nghiệm
 
 Mỗi phép thử: tiêu chuẩn áp dụng, áp lực hoặc điện áp thử, thời gian, tiêu chí, thiết bị đo còn hạn hiệu chuẩn, giá trị đo thật, người chứng kiến. Trị số thử lấy từ chỉ dẫn kỹ thuật; không nhớ chắc thì để trống và hỏi.
+Đổi cùng đơn vị trước khi so: 1 MPa = 10 bar, 1 GΩ = 1.000 MΩ. Nghiệm thu che khuất theo từng khu, chỉ đóng trần khu đã đạt.
 
 ## An toàn
 

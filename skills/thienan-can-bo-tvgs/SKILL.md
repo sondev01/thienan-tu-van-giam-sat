@@ -28,6 +28,12 @@ Sự kiện, giờ, vị trí, số đo, yêu cầu, phản hồi. Ghi trong ng�
 ## Mẫu thí nghiệm không đạt
 
 Không ký nghiệm thu, không bỏ kết quả xấu. Báo Trưởng đoàn, khoanh vùng cấu kiện, kiểm tra lại quy trình mẫu, thí nghiệm bổ sung trên kết cấu theo tiêu chuẩn, xin ý kiến thiết kế. Chưa kết luận thì dừng chất tải thêm.
+Đánh giá cường độ bê tông theo từng tổ mẫu, không gộp trung bình các tổ. Theo TCVN 4453 (*): trung bình tổ không nhỏ hơn mác và không viên nào dưới 85% mác; đối chiếu tiêu chuẩn của dự án.
+Một viên lệch nhiều so với viên giữa trong tổ: hỏi phòng thí nghiệm và tra TCVN 3118, không tự bỏ viên.
+
+## Kiểm ván khuôn
+
+Tim trục, kích thước, độ thẳng đứng hai phương, cao độ, kín khít, chống và giằng, chân cột, lỗ vệ sinh, chi tiết chôn sẵn; có ô số đo và dung sai theo tiêu chuẩn dự án.
 
 ## Căn cứ pháp lý
 
